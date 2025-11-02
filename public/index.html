@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarga tu Guía de Inteligencia Artificial</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-card">
+            <header>
+                <div class="title-wrapper">
+                    <svg class="title-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <h1>Guía de Inteligencia Artificial</h1>
+                </div>
+                <p class="subtitle">Completa el formulario para descargar tu guía gratuita</p>
+            </header>
+
+            <form id="downloadForm">
+                <div class="form-group">
+                    <label for="firstName">Nombre <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="firstName" 
+                        name="firstName" 
+                        required 
+                        autocomplete="given-name"
+                        placeholder="Ingresa tu nombre"
+                    >
+                    <span class="error-message" id="firstNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Apellido <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="lastName" 
+                        name="lastName" 
+                        required 
+                        autocomplete="family-name"
+                        placeholder="Ingresa tu apellido"
+                    >
+                    <span class="error-message" id="lastNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        required 
+                        autocomplete="email"
+                        placeholder="tu@email.com"
+                    >
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">País <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="country" 
+                        name="country" 
+                        required 
+                        autocomplete="country-name"
+                        placeholder="Ingresa tu país"
+                    >
+                    <span class="error-message" id="countryError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="companyName">Nombre de Empresa <span class="optional">(Opcional)</span></label>
+                    <input 
+                        type="text" 
+                        id="companyName" 
+                        name="companyName" 
+                        autocomplete="organization"
+                        placeholder="Nombre de tu empresa"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="profession">Actividad o Profesión <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="profession" 
+                        name="profession" 
+                        required 
+                        placeholder="Ej: Empresario, Consultor, Emprendedor"
+                    >
+                    <span class="error-message" id="professionError"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submitBtn" class="btn-primary">
+                        <span class="btn-text">Descargar Guía</span>
+                        <span class="btn-loading" id="btnLoading" style="display: none;">Enviando...</span>
+                    </button>
+                </div>
+
+                <div class="message" id="successMessage" style="display: none;">
+                    <p>¡Gracias! Tu guía se está descargando...</p>
+                </div>
+
+                <div class="message error" id="errorMessage" style="display: none;">
+                    <p id="errorText"></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
